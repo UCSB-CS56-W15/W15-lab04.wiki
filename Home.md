@@ -1,5 +1,43 @@
 Welcome to the W15-lab04 wiki!
 
+# HOW TO DEAL WITH PULL REQUESTS (as a moderator) for lab04
+
+This example assumes that **cgaucho** is the github.com id of the student doing a pull request.
+
+Step 1: Create a Team for the student.
+
+Go to https://github.com/UCSB-CS56-W15 and click on "Create New Team"
+
+Create a team called **Student_cgaucho**
+
+This may seem weird, but the reason is that for repos belonging to Organizations (in contradistinction to repos belong to individuals), permissions can ONLY be set at the level of teams, not individuals.  So you can't give an individual permission to a repo under an organization--you can ONLY give permission to a team.    We want these repos to belong to the organization so we can make them private, and so that all instructional staff (instructor, TAs mods) automatically have read/write access by virtue of being "owners".
+
+This team should have write access.
+
+Step 2: Invite to the student to his/her team.
+
+Invite cgaucho to be a member of Student_cgaucho.
+
+Step 3: Create a feedback repo for student.
+
+Under the UCSB-CS56-W15 organization create a PRIVATE repo called cs56_w15_feedback_cgaucho.
+
+It should have a README.md, but it need not have a gitignore or a license.
+
+Step 4: Add the student's team as a collaborator on the student's feedback repo.
+
+Go to settings, collaborators, add team.
+
+Step 5:  In the repo, create a file called lab04_feedback.md (which can be done directly in the github.com web interface--you do NOT need to clone, etc. unless you really really want to.)
+
+In that file, copy paste the following text below (Sample Rubric as Github Flavored Markdown Table).
+
+Step 6: Moderator fills in ONLY the +-o? column and the comments column.
+
+THEN the moderator is ready to accept the pull request.  You can also comment on the pull request directly in the github.com UI, by commenting on lines of source code in the usual way.
+
+
+
 # Sample Rubric as Github Flavored Markdown Table
 
 Feedback goes into a PRIVATE repo on github.com under the UCSB-CS56-W15 organization, that is shared ONLY with that individual student.    We will need to set up teams for each student.    
