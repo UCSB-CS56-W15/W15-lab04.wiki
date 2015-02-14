@@ -86,7 +86,7 @@ Here's what it looks like when formated:
 * Poss: Possible Points
 * Pts: Points Awarded (only filled in by TA or Instructor, NOT by moderator)
 
-| Item | +o?- | Poss | Pts | Summary | Comments  
+| Item | +o?-  | Poss | Pts | Summary | Comments  
 |------|-------|------|-----|-------------|-----------
 | SG1  |      |  20  |     | SimpleGui1 text, color | 
 | **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
