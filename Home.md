@@ -28,7 +28,7 @@ Step 4: Add the student's team as a collaborator on the student's feedback repo.
 
 Go to settings, collaborators, add team.
 
-Step 5:  In the repo, create a file called lab04_feedback.md (which can be done directly in the github.com web interface--you do NOT need to clone, etc. unless you really really want to.)
+Step 5:  In the repo, create a file called lab04_feedback.md (which can be done directly in the github.com web interface by clicking the'+' after the repo name/--you do NOT need to clone, etc. unless you really really want to.)
 
 In that file, copy paste the following text below (Sample Rubric as Github Flavored Markdown Table).
 
