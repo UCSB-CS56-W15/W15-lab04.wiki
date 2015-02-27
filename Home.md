@@ -104,3 +104,32 @@ Here's what it looks like when formated:
 | C6   |       |  40  |     | coding style good  |
 | **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
 | GP   |       |  30  |     | followed instructions   |
+
+
+Lab05 Rubric
+
+```
+
+* + o - are indications from Moderator's review
+ * o is **ok**, met expectations (no deductions),
+ * - **below expectations** (deduction might be made by TA or instructor), 
+ * + means **exceeds expectations** 
+  * In rare cases, instructor or TA might award points to offset other deductions. No guarantee of this.
+ * ? is a flag used by moderators to raise a **question** for the TA to investigate further
+* Poss: Possible Points
+* Pts: Points Awarded (only filled in by TA or Instructor, NOT by moderator)
+
+
+| Item | +o?- | Poss | Pts | Summary | Comments  
+|------|-------|------|-----|-------------|-----------
+| SG1  |      |  50  |     | in correct branch | 
+| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
+| SN1  |       |  50  |     | animation works  |
+| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
+| C1   |       |  50  |     | remote is there appropriately   |
+
+| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
+| GP   |       |  30  |     | followed instructions   |
+
+```
+I am working on a script to automate the remote checking
