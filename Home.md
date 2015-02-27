@@ -47,6 +47,7 @@ Normally we do that with scripts, but we might or might not end up doing that by
 Here's the raw stuff to copy/paste.   Each moderator should copy/paste this into the feedback, and then fill out ONLY the +o-? column, and the comments column.
 
 to do the grading we need to change the line in the build.xml file that starts with   <property name="studentName" value="edtropiax"/>  to the real student csil username.
+** or you can use >> export USER="csilUsername" from the command line to tell ant to access the proper package
 
 THEN: the TA or instructor fills in the numbers in the grade column, totals, and posts the grade to Gauchospace.
 
