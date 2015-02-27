@@ -126,10 +126,10 @@ Lab05 Rubric
 | **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
 | SN1  |       |  50  |     | animation works  |
 | **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
-| C1   |       |  50  |     | remote is there appropriately   |
+| C1   |       |  50  |     | coding style   |
 
 | **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
-| GP   |       |  30  |     | followed instructions   |
+| GP   |       |  0-50 Extra Credit  |     | animation is AWESOME!   |
 
 ```
 I am working on a script to automate the remote checking
