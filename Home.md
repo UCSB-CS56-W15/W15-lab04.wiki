@@ -106,7 +106,7 @@ Here's what it looks like when formated:
 | GP   |       |  30  |     | followed instructions   |
 
 
-Lab05 Rubric
+Lab05 Rubric: don't forget to git checkout lab05branch before grading!
 
 ```
 
@@ -132,4 +132,3 @@ Lab05 Rubric
 | GP   |       |  0-50 Extra Credit  |     | animation is AWESOME!   |
 
 ```
-I am working on a script to automate the remote checking
