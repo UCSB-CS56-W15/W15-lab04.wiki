@@ -127,8 +127,7 @@ Lab05 Rubric: don't forget to git checkout lab05branch before grading!
 | SN1  |       |  50  |     | animation works  |
 | **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
 | C1   |       |  50  |     | coding style   |
-
-| **Item** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
+| **Extra Credit** | **+o?-**| **Poss** | **Pts** | **Summary** | **Comments**  
 | GP   |       |  0-50 Extra Credit  |     | animation is AWESOME!   |
 
 ```
